@@ -1,0 +1,6 @@
+- PNAS, by Michael Gilead, Chelsea Boccagno, Melanie Silverman, Ran R. Hassin, Jochen Weber, and Kevin N. Ochsner 
+- doi:[10.1073/pnas.1600159113](http://dx.doi.org/10.1073/pnas.1600159113)
+
+> Significance
+
+> As Harper Lee tells us in To Kill a Mockingbird, “You never really understand a person until you consider things from his point of view, until you climb in his skin and walk around in it.” Classic theories in social psychology argue that this purported process of social simulation provides the foundations for self-regulation. In light of this, we investigated the neural processes whereby humans may regulate their affective responses to an event by simulating the way others would respond to it. Our results suggest that during perspective-taking, behavioral and neural signatures of negative affect indeed mimic the presumed affective state of others. Furthermore, the anterior medial prefrontal cortex—a region implicated in mental state inference—may orchestrate this affective simulation process.
