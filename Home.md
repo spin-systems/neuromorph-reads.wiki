@@ -1,6 +1,6 @@
 Welcome to the neuromorph-reads wiki!
 
-- Fork of [`bio-reads` wiki](https://github.com/spin-systems/bio-reads/wiki)
+- Fork of [_bio-reads_ wiki](https://github.com/spin-systems/bio-reads/wiki)
 
 Some other Wikis I write in:
 
